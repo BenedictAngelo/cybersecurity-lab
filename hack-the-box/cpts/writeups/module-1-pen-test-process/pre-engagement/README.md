@@ -82,7 +82,7 @@ Answer:
 <table width="100%">
   <tr>
     <td align="right">
-      <a href="../Vulnerability Assesment/README.md">Next: Vulnerability Assessment →</a>
+      <a href="../vulnerability-assesment/README.md">Next: Vulnerability Assessment →</a>
     </td>
   </tr>
 </table>

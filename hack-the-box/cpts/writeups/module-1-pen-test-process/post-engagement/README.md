@@ -114,7 +114,7 @@ Draft
 <table width="100%">
   <tr>
     <td align="left">
-      <a href="../Post Exploitation/README.md">← Previous: Post Exploitation</a>
+      <a href="../post-exploitation/README.md">← Previous: Post Exploitation</a>
     </td>
   </tr>
 </table>
