@@ -29,8 +29,11 @@ tmux split-window -h -t "$SESSION:2" -c "$HOME"
 # Left pane: Neovim
 tmux send-keys -t "$SESSION:2.1" "nvim ./infos.md" C-m
 
-# Right pane: normal terminal
-# Already starts in HOME
+# Create third window
+tmux new-window -t "$SESSION" -n "Workstation1" -c "$HOME"
+
+# Create fourth window
+tmux new-window -t "$SESSION" -n "Workstation2" -c "$HOME"
 
 # Select first window and left pane
 tmux select-window -t "$SESSION:1"
@@ -38,3 +41,4 @@ tmux select-pane -t "$SESSION:1.1"
 
 # Attach to session
 tmux attach-session -t "$SESSION"
+
